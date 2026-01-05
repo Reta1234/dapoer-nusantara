@@ -1,0 +1,21 @@
+/* loader styles for Dapoer Nusantara */
+#site-loader{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#7a4a2e 0%, #5b3a27 60%);color:#fff;font-family:'Poppins',system-ui,Arial,sans-serif}
+.loader-inner{text-align:center;padding:28px;border-radius:12px;backdrop-filter: blur(2px)}
+.pot{margin:0 auto 18px;display:flex;align-items:center;justify-content:center}
+.pot svg{display:block}
+.brand h1{margin:0;font-size:22px;letter-spacing:0.6px;color:#ffeccf}
+.brand .subtitle{margin:6px 0 0;font-size:13px;opacity:0.95;color:#ffe6bf}
+.steam path{stroke:#fff;opacity:0.9}
+.steam path{animation:steam 1800ms ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:250ms}
+.steam path:nth-child(3){animation-delay:500ms}
+@keyframes steam{0%{transform:translateY(0) scale(1);opacity:0.6}50%{transform:translateY(-8px) scale(1.03);opacity:1}100%{transform:translateY(-16px) scale(1.06);opacity:0}}
+.loader-bar{width:260px;height:8px;background:rgba(255,255,255,0.12);border-radius:999px;margin:18px auto 0;overflow:hidden}
+.loader-bar .bar-fill{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd89b,#d4a574);border-radius:999px;animation:fill 2s cubic-bezier(.2,.9,.3,1) forwards}
+@keyframes fill{0%{width:0}70%{width:82%}100%{width:100%}}
+
+/* fade out helper */
+#site-loader.fade-out{transition:opacity .6s ease,visibility .6s;opacity:0;visibility:hidden}
+
+/* responsive */
+@media (max-width:480px){.loader-inner{padding:18px}.brand h1{font-size:18px}.loader-bar{width:200px}}
